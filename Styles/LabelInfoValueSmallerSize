@@ -1,0 +1,12 @@
+FPT.Framework.Presentation.ControlStyle, FPT.Framework.Presentation
+{
+  "ForeColor": "@labelInfoValueFG",
+  "BackColor": "@transparent",
+  "Font": {
+      "Name": "Segoe UI",
+      "Size": 9,
+      "Style": 1,
+      "Weight": 600
+    },
+  "TextAlign": "MiddleLeft"
+}

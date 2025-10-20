@@ -1,0 +1,33 @@
+FPT.Framework.Presentation.GridViewStyle, FPT.Framework.Presentation
+{ 
+  "RowFormats": 
+    [
+	  {
+	    "Row": {
+		  "Type": 2,
+		  "Value": 0,
+		},
+		"ReferenceCell": {
+		  "Type": 1,
+		  "Value": "CoLichLamViec",
+	    },
+		"AppliesTo": {
+		  "Type": 2,
+		  "Value": 0,
+		},
+		"Expression": {
+		  "Type": 0,
+		  "Value": {
+		    "Type": 6,
+		    "Value": false,
+		  },
+		},
+		"Style": {
+		  "ForeColor": "@Red",		  
+		  "Font": "BoldItalic"
+		},
+	  }
+	],
+	"ColumnHeadersVisible": true,
+	"RowHeight": 25
+}

@@ -1,0 +1,11 @@
+FPT.Framework.Presentation.CameraViewerStyle, FPT.Framework.Presentation
+{
+  "ForeColor": "@formfg",
+  "BackColor": "@formbg",
+  "Font": "default",
+  "TextAlign": "MiddleLeft",
+  "IsUseThumbnails": "true",
+  "ThumbWidth": 150,
+  "ThumbHeight": 150,
+  "DelayCapture": 500
+}

@@ -1,0 +1,7 @@
+FPT.Framework.Presentation.ControlStyle, FPT.Framework.Presentation
+{
+  "ForeColor": "255,255,255",
+  "BackColor": "255,140,0",
+  "Font": "Bold",
+  "BorderStyle" : 1
+}

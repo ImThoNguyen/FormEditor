@@ -1,0 +1,12 @@
+FPT.Framework.Presentation.EntryStyle, FPT.Framework.Presentation
+{
+  "ForeColor": "@red",
+  "BackColor": "@textboxbg",
+  "DisableColor" : "@disabled",
+  "Font": "Bold",
+  "TextAlign": "MiddleRight",
+  "WaterMarkColor": "@textboxwatermark",
+  "WaterMarkActiveColor": "@textboxactivewatermark",
+  "WaterMarkFont": "Watermark",
+  "BorderStyle" : 1
+}

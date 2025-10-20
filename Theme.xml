@@ -1,15 +1,18 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <configuration>
-  <appSettings>
-    <add id="USE_ElasticSearch" value="true"/>
-    <add id="USE_HttpCompresion" value="1"/>
-  </appSettings>
   <folders>
-    <folder id="Image" path="Images"/>
+    <folder id="Image" path="D:\Workspace\FPT\TMHH\Source\99.Images"/>
     <!--<folder id="Image" path="http://10.86.222.71:112/Images/FPT00001/"/>-->
-    <folder id="Style" path="Styles"/>
+    <folder id="Style" path="D:\Workspace\FPT\TMHH\Source\98.Styles"/>
+    <!--#CORE·2023·10·00004 ADD-->
+    <folder id="Menu" path="Menus"/>
     <folder id="UITemplate" path="Controls"/>
   </folders>
+  <appSettings>
+	  <add id="USE_ElasticSearch" value="1"/>
+	  <add id="USE_HttpCompresion" value="0"/>
+    <add id="USE_Security" value="1"/>
+  </appSettings>
 
   <fonts>
     <font id="Default" name="Segoe UI" size="9.75" style="regular" weight="500"/>
@@ -276,7 +279,7 @@
     <control id="DateEntry" class="WinformUI.DateEntry" assembly="WinformUI" style="EntryDate"/>
     <control id="FileOpenButton" class="WinformUI.FileOpenButton" assembly="WinformUI"  style="ButtonStd"/>
     <control id="FileSaveButton" class="WinformUI.FileSaveButton" assembly="WinformUI"  style="ButtonStd"/>
-    <control id="TilePanel" class="DevXUI.RecentMenuPanel" assembly="DevXUI" style="PanelHomeTile"/>
+    <control id="TilePanel" class="DevXUI.RecentMenuPanel" assembly="DevXUI" style="PanelHomeTile"/>  
     <control id="HomeMenu" class="DevXUI.Menu" assembly="DevXUI" style="PanelMenu"/>
     <control id="HomeMenuItem" class="WinformUI.HomeMenuItem" assembly="WinformUI" style="ButtonMenuItem"/>
     <control id="TableLayoutPanel" class="WinformUI.TableLayoutPanel" assembly="WinformUI" style="ControlTransparent"/>

@@ -1,0 +1,1031 @@
+FPT.Framework.Presentation.GridViewStyle, FPT.Framework.Presentation
+{
+  "RowHeaderCellStyle": {
+    "ForeColor": "@gridhdrfg",
+    "BackColor": "@gridhdrbg",
+    "SelectionForeColor": "@white",
+    "SelectionBackColor": "255,51,153,255",
+    "Font": {
+      "Name": "Segoe UI",
+      "Size": 9.75,
+      "Style": 0,
+      "Weight": 400
+    },
+    "WrapMode": true,
+    "Padding": "0, 0, 0, 0"
+  },
+  "ColumnHeaderCellStyle": {
+    "ForeColor": "@gridhdrfg",
+    "BackColor": "@gridhdrbg",
+    "SelectionForeColor": "@white",
+    "SelectionBackColor": "255,51,153,255",
+    "Font": {
+      "Name": "Segoe UI",
+      "Size": 9.75,
+      "Style": 0,
+      "Weight": 400
+    },
+    "WrapMode": false,
+    "Padding": "0, 0, 0, 0"
+  },
+  "CellStyle": {
+    "ForeColor": "@gridcellfg1",
+    "BackColor": "@gridcellbg1",
+    "SelectionForeColor": "@gridselfg",
+    "SelectionBackColor": "@gridselbg",
+    "Font": {
+      "Name": "Segoe UI",
+      "Size": 9.75,
+      "Style": 0,
+      "Weight": 400
+    },
+    "WrapMode": false,
+    "Padding": "0, 0, 0, 0"
+  },
+  "AlternativeCellStyle": {
+    "ForeColor": "@gridcellfg2",
+    "BackColor": "@gridcellbg2",
+    "SelectionForeColor": "@gridselfg",
+    "SelectionBackColor": "@gridselbg",
+    "Font": {
+      "Name": "Segoe UI",
+      "Size": 9.75,
+      "Style": 0,
+      "Weight": 400
+    },
+    "WrapMode": false,
+    "Padding": "0, 0, 0, 0"
+  },
+  "GridColor": "@gridline",
+  "BackColor": "@gridbg",
+  "ForeColor": "255,0,0,0",
+  "RowHeight": 24,
+  "ColumnHeadersHeight": 26,
+  "RowHeadersWidth": 25,
+  "ColumnHeadersVisible": true,
+  "RowHeadersVisible": false,
+  "Groups": 
+	[
+	  {
+		"ForeColor": "@gridgroupfg1",
+		"BackColor": "@gridgroupbg1",
+		"SelectionForeColor": "@gridgroupselfg1",
+		"SelectionBackColor": "@gridgroupselbg1",
+		"Font": {
+		  "Name": "Segoe UI",
+		  "Size": 9.75,
+		  "Style": 0,
+		  "Weight": 400
+		},
+		"WrapMode": false,
+		"Padding": "0, 0, 0, 0"
+      },
+	],
+  "RowFormats": 
+    [
+	  {
+	    "Row": {
+		  "Type": 2,
+		  "Value": 0,
+		},
+		"ReferenceCell": {
+		  "Type": 1,
+		  "Value": "RAVIEN",
+	    },
+		"AppliesTo": {
+		  "Type": 2,
+		  "Value": 0,
+		},
+		"Expression": {
+		  "Type": 0,
+		  "Value": {
+		    "Type": 5,
+		    "Value": "1",
+		  },
+		},
+		"Style": {		  
+		  "Font": "BoldItalic"
+		},
+	  }
+      ,{
+	    "Row": {
+		  "Type": 0,
+		  "Value": "STT",
+		},
+		"ReferenceCell": {
+		  "Type": 1,
+		  "Value": "Color1",
+	    },
+		"AppliesTo": {
+		  "Type": 0,
+		  "Value": 7,
+		},
+		"Expression": {
+		  "Type": 0,
+		  "Value": {
+		    "Type": 0,
+		    "Value": 1,
+		  },
+		},
+		"Style": {
+		  "ForeColor": "252,127,3",
+		   "Font": "BoldItalic"
+		},
+	  }
+ 	,{
+	    "Row": {
+		  "Type": 0,
+		   "Value": "STT",
+		},
+		"ReferenceCell": {
+		  "Type": 1,
+		  "Value": "Color1",
+	    },
+		"AppliesTo": {
+		  "Type": 0,
+		  "Value": 7,
+		},
+		"Expression": {
+		  "Type": 0,
+		  "Value": {
+		    "Type": 0,
+		    "Value": 2,
+		  },
+		},
+		"Style": {
+		  "ForeColor": "@red",
+		   "Font": "BoldItalic"
+		},
+	  }
+	,{
+	    "Row": {
+		   "Type": 0,
+		  "Value": "STT",
+		},
+		"ReferenceCell": {
+		  "Type": 1,
+		  "Value": "Color1",
+	    },
+		"AppliesTo": {
+		  "Type": 0,
+		  "Value": 7,
+		},
+		"Expression": {
+		  "Type": 0,
+		  "Value": {
+		    "Type": 0,
+		    "Value": 3,
+		  },
+		},
+		"Style": {
+		  "ForeColor": "@green",
+		   "Font": "BoldItalic"
+		},
+	  }
+	  ,{
+	    "Row": {
+		  "Type": 0,
+		  "Value": "STT",
+		},
+		"ReferenceCell": {
+		  "Type": 1,
+		  "Value": "Color1",
+	    },
+		"AppliesTo": {
+		  "Type": 0,
+		  "Value": 7,
+		},
+		"Expression": {
+		  "Type": 0,
+		  "Value": {
+		    "Type": 0,
+		    "Value": 4,
+		  },
+		},
+		"Style": {
+		  "ForeColor": "3,146,94",
+		   "Font": "BoldItalic"
+		},
+	  }
+	,{
+	    "Row": {
+		  "Type": 0,
+		  "Value": "STT",
+		},
+		"ReferenceCell": {
+		  "Type": 1,
+		  "Value": "Color1",
+	    },
+		"AppliesTo": {
+		  "Type": 0,
+		  "Value": 7,
+		},
+		"Expression": {
+		  "Type": 0,
+		  "Value": {
+		    "Type": 0,
+		    "Value": 5,
+		  },
+		},
+		"Style": {
+		  "ForeColor": "255,165,0",
+		   "Font": "BoldItalic"
+		},
+	  }
+	   
+
+	   ,{
+	    "Row": {
+		  "Type": 0,
+		  "Value": "STT",
+		},
+		"ReferenceCell": {
+		  "Type": 1,
+		  "Value": "Color2",
+	    },
+		"AppliesTo": {
+		  "Type": 0,
+		  "Value": 8,
+		},
+		"Expression": {
+		  "Type": 0,
+		  "Value": {
+		    "Type": 0,
+		    "Value": 1,
+		  },
+		},
+		"Style": {
+		  "ForeColor": "252,127,3",
+		   "Font": "BoldItalic"
+		},
+	  }
+ 	,{
+	    "Row": {
+		  "Type": 0,
+		   "Value": "STT",
+		},
+		"ReferenceCell": {
+		  "Type": 1,
+		  "Value": "Color2",
+	    },
+		"AppliesTo": {
+		  "Type": 0,
+		  "Value": 8,
+		},
+		"Expression": {
+		  "Type": 0,
+		  "Value": {
+		    "Type": 0,
+		    "Value": 2,
+		  },
+		},
+		"Style": {
+		  "ForeColor": "@red",
+		   "Font": "BoldItalic"
+		},
+	  }
+	,{
+	    "Row": {
+		   "Type": 0,
+		  "Value": "STT",
+		},
+		"ReferenceCell": {
+		  "Type": 1,
+		  "Value": "Color2",
+	    },
+		"AppliesTo": {
+		  "Type": 0,
+		  "Value": 8,
+		},
+		"Expression": {
+		  "Type": 0,
+		  "Value": {
+		    "Type": 0,
+		    "Value": 3,
+		  },
+		},
+		"Style": {
+		  "ForeColor": "@green",
+		   "Font": "BoldItalic"
+		},
+	  }
+	  ,{
+	    "Row": {
+		  "Type": 0,
+		  "Value": "STT",
+		},
+		"ReferenceCell": {
+		  "Type": 1,
+		  "Value": "Color2",
+	    },
+		"AppliesTo": {
+		  "Type": 0,
+		  "Value": 8,
+		},
+		"Expression": {
+		  "Type": 0,
+		  "Value": {
+		    "Type": 0,
+		    "Value": 4,
+		  },
+		},
+		"Style": {
+		  "ForeColor": "3,146,94",
+		   "Font": "BoldItalic"
+		},
+	  }
+	,{
+	    "Row": {
+		  "Type": 0,
+		  "Value": "STT",
+		},
+		"ReferenceCell": {
+		  "Type": 1,
+		  "Value": "Color2",
+	    },
+		"AppliesTo": {
+		  "Type": 0,
+		  "Value": 8,
+		},
+		"Expression": {
+		  "Type": 0,
+		  "Value": {
+		    "Type": 0,
+		    "Value": 5,
+		  },
+		},
+		"Style": {
+		  "ForeColor": "255,165,0",
+		   "Font": "BoldItalic"
+		},
+	  }
+
+	   ,{
+	    "Row": {
+		  "Type": 0,
+		  "Value": "STT",
+		},
+		"ReferenceCell": {
+		  "Type": 1,
+		  "Value": "Color3",
+	    },
+		"AppliesTo": {
+		  "Type": 0,
+		  "Value": 9,
+		},
+		"Expression": {
+		  "Type": 0,
+		  "Value": {
+		    "Type": 0,
+		    "Value": 1,
+		  },
+		},
+		"Style": {
+		  "ForeColor": "252,127,3",
+		   "Font": "BoldItalic"
+		},
+	  }
+ 	,{
+	    "Row": {
+		  "Type": 0,
+		   "Value": "STT",
+		},
+		"ReferenceCell": {
+		  "Type": 1,
+		  "Value": "Color3",
+	    },
+		"AppliesTo": {
+		  "Type": 0,
+		  "Value": 9,
+		},
+		"Expression": {
+		  "Type": 0,
+		  "Value": {
+		    "Type": 0,
+		    "Value": 2,
+		  },
+		},
+		"Style": {
+		  "ForeColor": "@red",
+		   "Font": "BoldItalic"
+		},
+	  }
+	,{
+	    "Row": {
+		   "Type": 0,
+		  "Value": "STT",
+		},
+		"ReferenceCell": {
+		  "Type": 1,
+		  "Value": "Color3",
+	    },
+		"AppliesTo": {
+		  "Type": 0,
+		  "Value": 9,
+		},
+		"Expression": {
+		  "Type": 0,
+		  "Value": {
+		    "Type": 0,
+		    "Value": 3,
+		  },
+		},
+		"Style": {
+		  "ForeColor": "@green",
+		   "Font": "BoldItalic"
+		},
+	  }
+	  ,{
+	    "Row": {
+		  "Type": 0,
+		  "Value": "STT",
+		},
+		"ReferenceCell": {
+		  "Type": 1,
+		  "Value": "Color3",
+	    },
+		"AppliesTo": {
+		  "Type": 0,
+		  "Value": 9,
+		},
+		"Expression": {
+		  "Type": 0,
+		  "Value": {
+		    "Type": 0,
+		    "Value": 4,
+		  },
+		},
+		"Style": {
+		  "ForeColor": "3,146,94",
+		   "Font": "BoldItalic"
+		},
+	  }
+	,{
+	    "Row": {
+		  "Type": 0,
+		  "Value": "STT",
+		},
+		"ReferenceCell": {
+		  "Type": 1,
+		  "Value": "Color3",
+	    },
+		"AppliesTo": {
+		  "Type": 0,
+		  "Value": 9,
+		},
+		"Expression": {
+		  "Type": 0,
+		  "Value": {
+		    "Type": 0,
+		    "Value": 5,
+		  },
+		},
+		"Style": {
+		  "ForeColor": "255,165,0",
+		   "Font": "BoldItalic"
+		},
+	  }
+
+
+
+	  ,{
+	    "Row": {
+		  "Type": 0,
+		  "Value": "STT",
+		},
+		"ReferenceCell": {
+		  "Type": 1,
+		  "Value": "Color4",
+	    },
+		"AppliesTo": {
+		  "Type": 0,
+		  "Value": 10,
+		},
+		"Expression": {
+		  "Type": 0,
+		  "Value": {
+		    "Type": 0,
+		    "Value": 1,
+		  },
+		},
+		"Style": {
+		  "ForeColor": "252,127,3",
+		   "Font": "BoldItalic"
+		},
+	  }
+ 	,{
+	    "Row": {
+		  "Type": 0,
+		   "Value": "STT",
+		},
+		"ReferenceCell": {
+		  "Type": 1,
+		  "Value": "Color4",
+	    },
+		"AppliesTo": {
+		  "Type": 0,
+		  "Value": 10,
+		},
+		"Expression": {
+		  "Type": 0,
+		  "Value": {
+		    "Type": 0,
+		    "Value": 2,
+		  },
+		},
+		"Style": {
+		  "ForeColor": "@red",
+		   "Font": "BoldItalic"
+		},
+	  }
+	,{
+	    "Row": {
+		   "Type": 0,
+		  "Value": "STT",
+		},
+		"ReferenceCell": {
+		  "Type": 1,
+		  "Value": "Color4",
+	    },
+		"AppliesTo": {
+		  "Type": 0,
+		  "Value": 10,
+		},
+		"Expression": {
+		  "Type": 0,
+		  "Value": {
+		    "Type": 0,
+		    "Value": 3,
+		  },
+		},
+		"Style": {
+		  "ForeColor": "@green",
+		   "Font": "BoldItalic"
+		},
+	  }
+	  ,{
+	    "Row": {
+		  "Type": 0,
+		  "Value": "STT",
+		},
+		"ReferenceCell": {
+		  "Type": 1,
+		  "Value": "Color4",
+	    },
+		"AppliesTo": {
+		  "Type": 0,
+		  "Value": 10,
+		},
+		"Expression": {
+		  "Type": 0,
+		  "Value": {
+		    "Type": 0,
+		    "Value": 4,
+		  },
+		},
+		"Style": {
+		  "ForeColor": "3,146,94",
+		   "Font": "BoldItalic"
+		},
+	  }
+	,{
+	    "Row": {
+		  "Type": 0,
+		  "Value": "STT",
+		},
+		"ReferenceCell": {
+		  "Type": 1,
+		  "Value": "Color4",
+	    },
+		"AppliesTo": {
+		  "Type": 0,
+		  "Value": 10,
+		},
+		"Expression": {
+		  "Type": 0,
+		  "Value": {
+		    "Type": 0,
+		    "Value": 5,
+		  },
+		},
+		"Style": {
+		  "ForeColor": "255,165,0",
+		   "Font": "BoldItalic"
+		},
+	  }
+
+
+
+
+	  ,{
+	    "Row": {
+		  "Type": 0,
+		  "Value": "STT",
+		},
+		"ReferenceCell": {
+		  "Type": 1,
+		  "Value": "Color5",
+	    },
+		"AppliesTo": {
+		  "Type": 0,
+		  "Value": 11,
+		},
+		"Expression": {
+		  "Type": 0,
+		  "Value": {
+		    "Type": 0,
+		    "Value": 1,
+		  },
+		},
+		"Style": {
+		  "ForeColor": "252,127,3",
+		   "Font": "BoldItalic"
+		},
+	  }
+ 	,{
+	    "Row": {
+		  "Type": 0,
+		   "Value": "STT",
+		},
+		"ReferenceCell": {
+		  "Type": 1,
+		  "Value": "Color5",
+	    },
+		"AppliesTo": {
+		  "Type": 0,
+		  "Value": 11,
+		},
+		"Expression": {
+		  "Type": 0,
+		  "Value": {
+		    "Type": 0,
+		    "Value": 2,
+		  },
+		},
+		"Style": {
+		  "ForeColor": "@red",
+		   "Font": "BoldItalic"
+		},
+	  }
+	,{
+	    "Row": {
+		   "Type": 0,
+		  "Value": "STT",
+		},
+		"ReferenceCell": {
+		  "Type": 1,
+		  "Value": "Color5",
+	    },
+		"AppliesTo": {
+		  "Type": 0,
+		  "Value": 11,
+		},
+		"Expression": {
+		  "Type": 0,
+		  "Value": {
+		    "Type": 0,
+		    "Value": 3,
+		  },
+		},
+		"Style": {
+		  "ForeColor": "@green",
+		   "Font": "BoldItalic"
+		},
+	  }
+	  ,{
+	    "Row": {
+		  "Type": 0,
+		  "Value": "STT",
+		},
+		"ReferenceCell": {
+		  "Type": 1,
+		  "Value": "Color5",
+	    },
+		"AppliesTo": {
+		  "Type": 0,
+		  "Value": 11,
+		},
+		"Expression": {
+		  "Type": 0,
+		  "Value": {
+		    "Type": 0,
+		    "Value": 4,
+		  },
+		},
+		"Style": {
+		  "ForeColor": "3,146,94",
+		   "Font": "BoldItalic"
+		},
+	  }
+	,{
+	    "Row": {
+		  "Type": 0,
+		  "Value": "STT",
+		},
+		"ReferenceCell": {
+		  "Type": 1,
+		  "Value": "Color5",
+	    },
+		"AppliesTo": {
+		  "Type": 0,
+		  "Value": 11,
+		},
+		"Expression": {
+		  "Type": 0,
+		  "Value": {
+		    "Type": 0,
+		    "Value": 5,
+		  },
+		},
+		"Style": {
+		  "ForeColor": "255,165,0",
+		   "Font": "BoldItalic"
+		},
+	  }
+
+	  
+
+	  ,{
+	    "Row": {
+		  "Type": 0,
+		  "Value": "STT",
+		},
+		"ReferenceCell": {
+		  "Type": 1,
+		  "Value": "Color6",
+	    },
+		"AppliesTo": {
+		  "Type": 0,
+		  "Value": 12,
+		},
+		"Expression": {
+		  "Type": 0,
+		  "Value": {
+		    "Type": 0,
+		    "Value": 1,
+		  },
+		},
+		"Style": {
+		  "ForeColor": "252,127,3",
+		   "Font": "BoldItalic"
+		},
+	  }
+ 	,{
+	    "Row": {
+		  "Type": 0,
+		   "Value": "STT",
+		},
+		"ReferenceCell": {
+		  "Type": 1,
+		  "Value": "Color6",
+	    },
+		"AppliesTo": {
+		  "Type": 0,
+		  "Value": 12,
+		},
+		"Expression": {
+		  "Type": 0,
+		  "Value": {
+		    "Type": 0,
+		    "Value": 2,
+		  },
+		},
+		"Style": {
+		  "ForeColor": "@red",
+		   "Font": "BoldItalic"
+		},
+	  }
+	,{
+	    "Row": {
+		   "Type": 0,
+		  "Value": "STT",
+		},
+		"ReferenceCell": {
+		  "Type": 1,
+		  "Value": "Color6",
+	    },
+		"AppliesTo": {
+		  "Type": 0,
+		  "Value": 12,
+		},
+		"Expression": {
+		  "Type": 0,
+		  "Value": {
+		    "Type": 0,
+		    "Value": 3,
+		  },
+		},
+		"Style": {
+		  "ForeColor": "@green",
+		   "Font": "BoldItalic"
+		},
+	  }
+	  ,{
+	    "Row": {
+		  "Type": 0,
+		  "Value": "STT",
+		},
+		"ReferenceCell": {
+		  "Type": 1,
+		  "Value": "Color6",
+	    },
+		"AppliesTo": {
+		  "Type": 0,
+		  "Value": 12,
+		},
+		"Expression": {
+		  "Type": 0,
+		  "Value": {
+		    "Type": 0,
+		    "Value": 4,
+		  },
+		},
+		"Style": {
+		  "ForeColor": "3,146,94",
+		   "Font": "BoldItalic"
+		},
+	  }
+	,{
+	    "Row": {
+		  "Type": 0,
+		  "Value": "STT",
+		},
+		"ReferenceCell": {
+		  "Type": 1,
+		  "Value": "Color6",
+	    },
+		"AppliesTo": {
+		  "Type": 0,
+		  "Value": 12,
+		},
+		"Expression": {
+		  "Type": 0,
+		  "Value": {
+		    "Type": 0,
+		    "Value": 5,
+		  },
+		},
+		"Style": {
+		  "ForeColor": "255,165,0",
+		   "Font": "BoldItalic"
+		},
+	  }
+
+	 ,{
+	    "Row": {
+		  "Type": 2,
+		  "Value": 0,
+		},
+		"ReferenceCell": {
+		  "Type": 1,
+		  "Value": "Color7",
+	    },
+		"AppliesTo": {
+		  "Type": 0,
+		  "Value": 7,
+		},
+		"Expression": {
+		  "Type": 0,
+		  "Value": {
+		    "Type": 6,
+		    "Value": true,
+		  },
+		},
+		"Style": {	  
+		  "ForeColor": "@Red",	
+		  "Font": "Strikeout"
+		},
+	  }
+
+
+	   ,{
+	    "Row": {
+		  "Type": 2,
+		  "Value": 0,
+		},
+		"ReferenceCell": {
+		  "Type": 1,
+		  "Value": "Color8",
+	    },
+		"AppliesTo": {
+		  "Type": 0,
+		  "Value": 8,
+		},
+		"Expression": {
+		  "Type": 0,
+		  "Value": {
+		    "Type": 6,
+		    "Value": true,
+		  },
+		},
+		"Style": {	  
+		  "ForeColor": "@Red",	
+		  "Font": "Strikeout"
+		},
+	  }
+
+	   ,{
+	    "Row": {
+		  "Type": 2,
+		  "Value": 0,
+		},
+		"ReferenceCell": {
+		  "Type": 1,
+		  "Value": "Color9",
+	    },
+		"AppliesTo": {
+		  "Type": 0,
+		  "Value": 9,
+		},
+		"Expression": {
+		  "Type": 0,
+		  "Value": {
+		    "Type": 6,
+		    "Value": true,
+		  },
+		},
+		"Style": {	  
+		  "ForeColor": "@Red",	
+		  "Font": "Strikeout"
+		},
+	  }
+
+	  ,{
+	    "Row": {
+		  "Type": 2,
+		  "Value": 0,
+		},
+		"ReferenceCell": {
+		  "Type": 1,
+		  "Value": "Color10",
+	    },
+		"AppliesTo": {
+		  "Type": 0,
+		  "Value": 10,
+		},
+		"Expression": {
+		  "Type": 0,
+		  "Value": {
+		    "Type": 6,
+		    "Value": true,
+		  },
+		},
+		"Style": {	  
+		  "ForeColor": "@Red",	
+		  "Font": "Strikeout"
+		},
+	  }
+	
+	,{
+	    "Row": {
+		  "Type": 2,
+		  "Value": 0,
+		},
+		"ReferenceCell": {
+		  "Type": 1,
+		  "Value": "Color11",
+	    },
+		"AppliesTo": {
+		  "Type": 0,
+		  "Value": 11,
+		},
+		"Expression": {
+		  "Type": 0,
+		  "Value": {
+		    "Type": 6,
+		    "Value": true,
+		  },
+		},
+		"Style": {	  
+		  "ForeColor": "@Red",	
+		  "Font": "Strikeout"
+		},
+	  }
+	  ,{
+	    "Row": {
+		  "Type": 2,
+		  "Value": 0,
+		},
+		"ReferenceCell": {
+		  "Type": 1,
+		  "Value": "Color12",
+	    },
+		"AppliesTo": {
+		  "Type": 0,
+		  "Value": 12,
+		},
+		"Expression": {
+		  "Type": 0,
+		  "Value": {
+		    "Type": 6,
+		    "Value": true,
+		  },
+		},
+		"Style": {	  
+		  "ForeColor": "@Red",	
+		  "Font": "Strikeout"
+		},
+	  }
+
+	]
+}

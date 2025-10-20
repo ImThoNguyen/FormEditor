@@ -1,0 +1,7 @@
+FPT.Framework.Presentation.ControlStyle, FPT.Framework.Presentation
+{
+  "ForeColor": "@labelfg",
+  "BackColor": "255, 255, 255",
+  "Font": "Bold",
+  "TextAlign": "MiddleCenter",
+}

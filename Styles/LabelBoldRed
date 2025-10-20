@@ -1,0 +1,6 @@
+FPT.Framework.Presentation.ControlStyle, FPT.Framework.Presentation
+{
+  "ForeColor": "@red", 
+  "Font": "Bold",
+  "TextAlign": "MiddleLeft"
+}

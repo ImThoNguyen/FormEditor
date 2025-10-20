@@ -1,0 +1,7 @@
+FPT.Framework.Presentation.ControlStyle, FPT.Framework.Presentation
+{
+  "ForeColor": "253, 203, 103, 1",
+  "BackColor": "@transparent",
+  "Font": "GroupHeader",
+  "TextAlign": "MiddleLeft"
+}
